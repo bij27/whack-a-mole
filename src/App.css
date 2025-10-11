@@ -1,0 +1,14 @@
+
+.welcome-screen{
+    display: grid;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    font-size: 30px;
+    width: 100vw;
+}
+
+h1{
+    display: grid;
+    justify-content: center;
+}
